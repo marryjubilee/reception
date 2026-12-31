@@ -14,7 +14,7 @@
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "IBM Plex Sans KR","Apple SD Gothic Neo",sans-serif;overflow-x:clip}
 section,header{padding:22px max(5vw,16px)}section>*,header>*{max-width:900px;margin-inline:auto}
-h1,h2{line-height:1.15;margin:0}h2{font-size:22px}p{margin:0}
+h1,h2{line-height:1.15;margin:0}h2{font-size:22px}p{margin-block:0;word-break:keep-all;overflow-wrap:anywhere}
 button,input,select{font:inherit;color:inherit;min-height:44px;border-radius:8px;border:1px solid var(--line);background:var(--bg);padding:8px 14px}
 button{cursor:pointer;touch-action:manipulation}button:disabled{opacity:.4}
 .act button,#add{border-radius:999px;box-shadow:0 3px 0 var(--line);font-weight:600}.act button:active,#add:active{transform:translateY(3px);box-shadow:none}.act .main{box-shadow:0 4px 0 light-dark(#3f2312,#a98a62)}
@@ -26,7 +26,7 @@ button{cursor:pointer;touch-action:manipulation}button:disabled{opacity:.4}
 <style>
 header{background:linear-gradient(#8b5a36,#4a2a16);color:#f8e3bd}.brand{display:flex;align-items:center;gap:12px}.brand img{width:60px;height:60px;border-radius:14px;box-shadow:0 2px 8px #0006}h1{font:700 21px/1.2 var(--serif)}h2{font-family:var(--serif)}
 header{text-align:center;padding-bottom:30px}#clock{font-family:var(--serif);font-size:clamp(60px,18vw,120px);font-weight:400;line-height:1.1;letter-spacing:-.02em;font-variant-numeric:tabular-nums;margin-block:10px 4px}
-#last{font-size:24px;font-weight:700;min-height:36px}
+#last{font-size:24px;font-weight:700;min-height:36px;text-wrap:balance}
 #ready{font-size:14px}
 </style>
 <header>
